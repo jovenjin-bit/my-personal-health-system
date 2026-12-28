@@ -1,0 +1,23 @@
+# Environment & secrets
+.env
+*.pem
+*.key
+
+# Personal health data (NEVER commit to public repo)
+data/
+*.csv
+*.sqlite
+*.db
+data/raw/
+data/processed/
+
+# Allow config JSON, ignore other JSON snapshots
+*.json
+!config/endpoints.json
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
